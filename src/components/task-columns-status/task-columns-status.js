@@ -10,6 +10,7 @@ const allColumnStatuses = [
   "blocked",
   "paused",
   "done",
+  "cancelled",
 ];
 
 const columnLabels = {
@@ -19,6 +20,7 @@ const columnLabels = {
   blocked: "Bloqueado",
   paused: "En pausa",
   done: "Completado",
+  cancelled: "Cancelado",
 };
 
 function getToggleBtn() {
