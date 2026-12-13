@@ -106,7 +106,7 @@ function renderSelectColumnsTooltip() {
     .map(
       (statusKey) => `
       <div class="select-columns-item">
-        <input type="checkbox" class="select-columns-checkbox" data-status="${statusKey}" ${isCollapsed(statusKey) ? "" : "checked"} />
+        <input type="checkbox" class="select-columns-checkbox" data-status="${statusKey}" />
         <span class="select-columns-item__label">${columnLabels[statusKey]}</span>
         <span class="select-columns-item__count">${getTaskCount(statusKey)}</span>
       </div>`
@@ -304,6 +304,15 @@ document.addEventListener("click", (event) => {
       return;
     }
 
+    return;
+  }
+
+  const item = event.target.closest(".select-columns-item");
+  if (item) {
+    const checkbox = item.querySelector(".select-columns-checkbox");
+    if (checkbox) {
+      checkbox.checked = !checkbox.checked;
+    }
     return;
   }
 
