@@ -82,7 +82,7 @@ function taskCardTemplate(card) {
         <h3 class="card-title">${title}</h3>
         <div class="card-options">
           <button type="button" class="options-btn" aria-label="Opciones" aria-haspopup="true" aria-expanded="false">
-            <i class="ri-more-2-fill"></i>
+            <i class="ri-more-fill"></i>
           </button>
           ${optionsTooltipTemplate({ tagsActionLabel })}
         </div>
@@ -272,6 +272,10 @@ function closeAllPopups() {
     tooltip.hidden = true;
     const btn = tooltip.parentElement.querySelector(".options-btn");
     if (btn) btn.setAttribute("aria-expanded", "false");
+  });
+
+  document.querySelectorAll(".column-options-tooltip").forEach((tooltip) => {
+    tooltip.hidden = true;
   });
 
   assigneePicker.hidden = true;
@@ -477,7 +481,8 @@ document.addEventListener("click", (event) => {
     !event.target.closest(".due-date-picker") &&
     !event.target.closest(".status-picker") &&
     !event.target.closest(".category-picker") &&
-    !event.target.closest(".options-tooltip")
+    !event.target.closest(".options-tooltip") &&
+    !event.target.closest(".column-options-tooltip")
   ) {
     closeAllPopups();
   }
