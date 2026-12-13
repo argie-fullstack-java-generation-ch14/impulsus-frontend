@@ -5,6 +5,7 @@ const chipStatusClasses = {
   paused: "status-paused",
   blocked: "status-blocked",
   done: "status-done",
+  cancelled: "status-cancelled",
 };
 
 const statusLabels = {
@@ -14,6 +15,7 @@ const statusLabels = {
   blocked: "Bloqueado",
   paused: "En pausa",
   done: "Completada",
+  cancelled: "Cancelado",
 };
 
 function statusChipTemplate({ status = "in-progress", label }) {

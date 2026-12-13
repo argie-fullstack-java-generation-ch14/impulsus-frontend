@@ -1,6 +1,9 @@
 (() => {
   let editingTaskId = null;
   const defaultStatus = "pending";
+
+// Status options
+const statusOptions = ["pending", "in-progress", "in-review", "blocked", "paused", "done", "cancelled"];
   const defaultCategory = "";
   const assigneePlaceholderHtml = `
     <span class="assignee-select__placeholder">

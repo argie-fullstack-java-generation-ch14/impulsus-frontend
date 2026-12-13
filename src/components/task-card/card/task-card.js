@@ -14,6 +14,7 @@ const columnStatusKeys = [
   "blocked",
   "paused",
   "done",
+  "cancelled",
 ];
 
 function taskCardTemplate(card) {

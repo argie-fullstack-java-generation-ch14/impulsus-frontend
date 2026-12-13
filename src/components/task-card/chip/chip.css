@@ -77,6 +77,15 @@
   background-color: #16a34a;
 }
 
+.status-cancelled {
+  background-color: #fecaca;
+  color: #dc2626;
+}
+
+.status-cancelled .status-dot {
+  background-color: #f87171;
+}
+
 /* .tags-row {
   display: flex;
   flex-wrap: wrap;
