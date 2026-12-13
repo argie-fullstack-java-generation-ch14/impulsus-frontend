@@ -154,6 +154,11 @@
   background-color: rgba(34, 197, 94, 0.14);
 }
 
+.category-aprender-para-ensenar {
+  color: #0284c7;
+  background-color: rgba(14, 165, 233, 0.14);
+}
+
 .category-proposito-carrera {
   color: #4338ca;
   background-color: rgba(99, 102, 241, 0.14);
@@ -216,6 +221,10 @@
 
   .category-deseos-gustos {
     color: #f472b6;
+  }
+
+  .category-aprender-para-ensenar {
+    color: #38bdf8;
   }
 
   .category-accion-transitoria {

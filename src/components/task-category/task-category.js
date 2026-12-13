@@ -47,6 +47,12 @@ const taskCategories = {
     description:
       "Tareas puntuales, diligencias o imprevistos del día a día que se resuelven una vez y liberan espacio mental.",
   },
+  "aprender-para-ensenar": {
+    label: "Aprender para enseñar",
+    icon: "fa-solid fa-chalkboard-user",
+    description:
+      "Rutinas ancla y entrenamiento mental diario que construyen disciplina a través de pequeñas acciones constantes.",
+  },
 };
 
 function taskCategoryAvatarTemplate(categoryKey) {
