@@ -341,15 +341,14 @@
   justify-content: center;
   height: auto;
   width: auto;
-  line-height: 1.4;
-  letter-spacing: 2px;
+  letter-spacing: -1px;
   border-left: 1px solid var(--border-color);
   padding-left: 0;
 }
 
 .column-container.collapsed .column-options {
   top: -10px;
-  right: -4px;
+  right: -10px;
   padding: 6px;
   font-size: 16px;
   display: flex;
