@@ -1,7 +1,7 @@
 const taskCategories = {
   "habito-mentalidad": {
     label: "Hábitos y Mentalidades",
-    icon: "fa-solid fa-seedling",
+    icon: "fa-solid fa-brain",
     description:
       "Rutinas ancla y entrenamiento mental diario que construyen disciplina a través de pequeñas acciones constantes.",
   },
