@@ -58,6 +58,16 @@
       </section>
 
       <section class="board-section">
+        <div class="columns-toolbar">
+          <button type="button" class="toggle-all-columns-btn" aria-label="Minimizar todas las columnas">
+            <i class="ri-minus-line"></i>
+            <span>Minimizar todo</span>
+          </button>
+          <button type="button" class="select-columns-btn" aria-label="Seleccionar columnas">
+            <i class="ri-checkbox-circle-line"></i>
+            <span>Seleccionar</span>
+          </button>
+        </div>
         <div class="kanban-grid" id="taskColumnsStatus"></div>
       </section>
     </main>
@@ -89,6 +99,7 @@
   <script src="components/task-form/task-form-validation.js"></script>
   <script src="components/task-form/task-form.js"></script>
   <script src="components/task-comments/task-comments.js"></script>
+  <script src="components/task-columns-status/task-columns-status.js"></script>
 
 </body>
 
