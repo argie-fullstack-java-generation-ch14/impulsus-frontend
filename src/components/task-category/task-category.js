@@ -17,6 +17,12 @@ const taskCategories = {
     description:
       "Entrenamiento físico, ejercicio diario, deportes, artes marciales y cuidado activo de la salud corporal.",
   },
+  "aprender-enseñar": {
+    label: "Aprender para enseñar",
+    icon: "fa-solid fa-chalkboard-user",
+    description:
+      "Competencias pedagógicas, diseño de aprendizajes y compartimiento de conocimientos.",
+  },
   "hitos-vida": {
     label: "Hitos de Vida",
     icon: "fa-solid fa-signs-post",
@@ -46,12 +52,6 @@ const taskCategories = {
     icon: "fa-solid fa-bolt",
     description:
       "Tareas puntuales, diligencias o imprevistos del día a día que se resuelven una vez y liberan espacio mental.",
-  },
-  "aprender-para-ensenar": {
-    label: "Aprender para enseñar",
-    icon: "fa-solid fa-chalkboard-user",
-    description:
-      "Rutinas ancla y entrenamiento mental diario que construyen disciplina a través de pequeñas acciones constantes.",
   },
 };
 
